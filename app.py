@@ -278,7 +278,7 @@ elif vade_gun > 75:
 
 # Gemini API (Secrets üzerinden veya opsiyonel kutudan)
 secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
-if st.button("🤖 Gemini AI ile Detaylı Yönetici Özeti Üret"):
+if st.button("🤖 AI ile Detaylı Yönetici Özeti Üret"):
     if not secret_key:
         st.info("Streamlit Cloud Secrets bölümüne `GEMINI_API_KEY` eklendiğinde canlı LLM yorumu burada üretilir.")
     else:
