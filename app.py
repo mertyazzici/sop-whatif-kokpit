@@ -294,7 +294,7 @@ Aşağıdaki What-If simülasyon sonuçlarını üst yönetim (CEO/CFO) için 4 
 - Doluluk: %{kapasite_doluluk:.1f}, Kayıp Satış: {fmt_tr(kayip_adet_top)} birim ({fmt_tr(kayip_ciro_top)} TL).
 - Darboğaz: {darbogaz_ozet}
 """
-                resp = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+                resp = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
                 st.markdown(resp.text)
             except Exception as e:
                 st.error(f"Gemini API hatası: {e}")
